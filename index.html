@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gMoo Cow — Jelly Run</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>gMoo Cow — Jelly Run 🐮</h1>
+    <div id="hud">
+      <button id="playBtn">Play</button>
+      <button id="pauseBtn" disabled>Pause</button>
+      <button id="resetBtn" disabled>Reset</button>
+      <span id="score">Score: 0</span>
+      <span id="best">Best: 0</span>
+    </div>
+
+    <canvas id="game" width="900" height="520" aria-label="Game canvas"></canvas>
+
+    <section id="howto">
+      <p>Collect <b>jelly beans</b> 🌈 for points and avoid the <b>milk cartons</b> 🥛. Each candy = +5 and triggers a “gMoo!”.</p>
+      <p><b>Controls:</b> Mouse / touch: move the cow. • Keyboard: Arrow keys / WASD.</p>
+    </section>
+
+    <footer>Built for Vercel • @lamumu edition</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
